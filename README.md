@@ -9,7 +9,8 @@ The brain of my homeschool app, rebuilt in Python
 ## Why I'm building it
 I built a homeschool tracker for my family using Base44. I'm rebuilding it's logic myself in Python to learn how it really works
 
-##Progress
+## Progress
+- [x] Set up the project
 - [ ] Lesson Line
 - [ ] Ratings (Got it, Getting there, Needs more)
 - [ ] Day Types
