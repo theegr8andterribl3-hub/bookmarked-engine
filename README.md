@@ -11,7 +11,7 @@ I built a homeschool tracker for my family using Base44. I'm rebuilding it's log
 
 ## Progress
 - [x] Set up the project
-- [ ] Lesson Line
-- [ ] Ratings (Got it, Getting there, Needs more)
+- [x] Lesson Line
+- [x] Ratings (Got it, Getting there, Needs more)
 - [ ] Day Types
 - [ ] Review Days
