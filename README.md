@@ -7,7 +7,7 @@ The brain of my homeschool app, rebuilt in Python
 -Pulls the right lessons for review days
 
 ## Why I'm building it
-I built a homeschool tracker for my family using Base44. I'm rebuilding it's ogic myself in Python to learn how it really works
+I built a homeschool tracker for my family using Base44. I'm rebuilding it's logic myself in Python to learn how it really works
 
 ##Progress
 - [ ] Lesson Line
